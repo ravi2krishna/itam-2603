@@ -493,6 +493,59 @@ Class - 9
     A Category for CI Class (Computer) Already Exists.
 
     
+Class - 10
+==========
+
+    -> Manufacturers & Vendors 
+
+        -> A Manufacturer Is A Company That Creates Some Products To Sell. 
+
+            -> An Example Could Be Intel Who Creates and Sells, CPU Processors
+
+            -> Another Example Could Be Nvidia Who Creates and Sells, GPU's 
+
+            -> In ServiceNow, It's Important To Track All Your Hardware Assets 
+            Based On Manufacturers, so that we can easily run Reports
+
+
+        -> A Vendor Is An Individual or An Company That You Do Business With 
+        To Procure Goods and Services 
+
+            -> An Example Could Be Amazon, Where You Can Get Computer Peripherals 
+
+            -> An Individual Like John, Where You Can Get Networking Peripherals 
+
+            -> NOTE: Sometimes Vendors Can Also Be Manufacturers 
+
+            -> Taking Dell As An Example, They Manufacturer Laptops, but at the 
+            same time, they also sell their products and services to Organization 
+
+            -> In ServiceNow, It's Important To Track All Your Vendors 
+            Whom You Do Business With, so that we can easily run Reports   
+
+        -> NOTE: Manufacturers and Vendors In ServiceNow are Stored Together
+        In the Company Table.
+
+        -> By default when we try creating Company, it doesn't go with 
+        either Manufacturer or Vendor.
+
+        -> NOTE: To Create Manufacturer or Vendor, select "Default View"
+
+        -> When Creating Manufacturer, it will be enabled with company record 
+        w.r.t Hardware Model and Consumable Models 
+
+            -> Dell Inc. Alienware M14x (Hardware Model) 
+
+                -> Manufacturer (Dell Inc) (Preview Record)
+
+            ->  Logitech Desktop Optical Wireless Mouse (Consumable Model)
+
+                -> Manufacturer (Logitech) (Preview Record)
+
+
+
+
+
 
 
 
