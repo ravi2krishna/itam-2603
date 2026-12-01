@@ -544,6 +544,37 @@ Class - 10
 
 
 
+Class - 11
+==========
+
+    -> Locations 
+
+        -> A Location In ServiceNow Represents A Physical Place
+        That Your Organization Owns / Leases, To Do Business At.
+
+        -> Managing Locations Of Your Organizations In ServiceNow Helps 
+        You Organize Hardware Assets, So That Based On Locations 
+        We Get Insights Like Expenditure, Stock Availability, Quantity etc 
+
+        -> In ServiceNow, You Can Create Location Hierarchies, which is great 
+        if you have an Organization that has multiple Locations with multiple 
+        buildings, floors, rooms, racks.
+
+        -> Creating Custom Location(London) To Store Inventory
+
+    
+    -> Stockrooms 
+
+        -> In ServiceNow Stockrooms Are Designated Areas Where Assets Are Held 
+        For The Purpose Of Storage.
+
+        -> Stockrooms Allows The Asset Management Teams To Store Assets, 
+        When They Are Not In Use 
+
+        -> Stockrooms Typically Have Shelves & Drawers 
+
+        
+
 
 
 
