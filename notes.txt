@@ -574,7 +574,60 @@ Class - 11
         -> Stockrooms Typically Have Shelves & Drawers 
 
         
+Class - 12
+==========
 
+    -> Stock Distribution is an Important factor in ensuring 
+    the asset management team can Fulfill asset Request successfully 
+    and on time.
+
+    -> Benefits Of Stockrooms
+
+        -> Single Collection Point For Asset Requests 
+
+        -> Safe and Secure Storage 
+
+        -> Easily Monitor All Available Assets 
+
+        -> Meet Regulatory and Compliance Standards 
+
+    
+    -> Types Of Stockrooms
+
+        -> Central Warehouse
+
+            -> This Type Of Stockroom is where most of the hardware assets 
+            are shipped from(central ware house) (London Office)
+
+        -> Field Agent
+
+            -> This Type of Stockroom is a virtual stock room, which is used 
+            to indicate when an asset has been delivered and is currently 
+            with an field agent 
+
+        -> FSL (Forward Shipping Location)
+
+            -> This Type of Stockroom is small stockroom type designed for 
+            rapid fulfillment—typically shipping parts via overnight delivery 
+            to support field service.
+
+        -> On site
+
+            -> This Type of Stockroom is On Site, which is located within your Organization
+            and is most commonly used type of Stockroom
+
+        -> PUDO
+
+            -> This Type of Stockroom Referred as Pick Up and Drop Off,
+            Used To Pick Up and Drop Off Based On Requests  
+
+        -> Warehouse 
+
+            -> This Type of Stockroom is similar to Central Warehouse, 
+            but this is located far away from the Organization and 
+            requires assets to be shipped to and from it 
+
+            
 
 
 
