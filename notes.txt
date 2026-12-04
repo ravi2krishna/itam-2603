@@ -628,12 +628,69 @@ Class - 12
             requires assets to be shipped to and from it 
 
             
+Class - 13
+==========
+
+    -> Asset Depreciation 
+
+        -> Asset Depreciation Is the process followed by Organizations to 
+        allocate the cost of an asset over the duration of it's useful life.
+
+        -> This process typically Fulfilled by "Account and Financial" Teams 
+
+        -> To Calculate Depreciation Of An Asset , We Need Following Information 
+
+            -> Useful Life: The Amount Of Years the asset is typically useful for 
+            Taking an example of laptop/desktop, they are useful for 5 years 
+
+            -> Total Price: Total Amount the Organization pays for the asset 
+
+            -> Purchase Date: Date The Asset Was Procured From Vendor 
+
+            -> Depreciation Method: Formula Used To Calculate the Depreciation
+            of an asset over it's useful life 
+
+            -> Salvage Value: The Amount the Asset will be worth when 
+            it's fully Depreciated 
+
+        
+        -> In Asset Management, the most popular Depreciation Methods 
+        Thats Organizations Use are 
+
+            -> Straight Line (SL)
+
+            -> Double Declining Balance (DDB)
+
+        
+        -> Straight Line 
+
+            -> It's the most simple Depreciation Method, as the cost of 
+            an asset is allocated equally over the useful life an asset 
+
+            -> For Example A Laptop, was Purchased by Organization for $1000
+            and it's Depreciation for useful life of 5 years and Salvage value $50 
+
+            -> To Calculate Yearly Depreciation Using Straight Line(SL) Approach 
+
+                -> Depreciation Amount = Subtract Salvage Value From 
+                Purchased Value then Divide by useful life in years 
 
 
 
+        -> Double Declining Balance (DDB)
 
+            -> NOTE: In Double Declining Balance Method The Assets Lose 
+            Most Of The Value in their first years 
 
+            -> NOTE: Taking An Example Of Mobile Phone, they typically 
+            lose their value 40-50% in their first years 
 
+            -> For Example A Laptop, was Purchased by Organization for $1000
+            and it's Depreciation for useful life of 5 years and Salvage value $50 
+
+            -> To Calculate Yearly Depreciation Using Double Declining Balance (DDB) Approach 
+
+                -> Depreciation Amount = (100% Of Asset Value / useful life) X 2 
 
 
 
