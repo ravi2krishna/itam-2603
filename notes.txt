@@ -693,8 +693,72 @@ Class - 13
                 -> Depreciation Amount = (100% Of Asset Value / useful life) X 2 
 
 
+Class - 14
+==========
+
+    -> Cost Centers 
+
+        -> A Cost Center Is a Business Unit Within An Organization 
+        that is setup for the purpose of allocating costs against 
+
+        -> Organizations use cost Centers for Accounting 
+
+        -> NOTE: By Tracking Costs On Department Level, Organizations 
+        will be easily managing the budgets 
 
 
+    -> Hardware Model Life Cycle 
+
+        -> Hardware Model Life Cycle are records that contain 
+        Specific End-Of-Life(EOL) date issued from a Manufacturer 
+
+        -> EOL dates are issued from Manufacturers when their products/services 
+        are reaching or have reached end of line and Manufacturer has 
+        no longer decided to support these products anymore 
+
+        -> NOTE: When Manufacturers No Longer support a particular product,
+        they publish following end of life events 
+
+            -> General Availability 
+
+            -> End Of Sale 
+
+            -> End Of Support
+
+            -> End Of Life 
+
+        
+        -> Apple Mac Book 
+
+            -> General Availability 
+
+                -> 2025 - 04 - 01
+
+            -> End Of Sale 
+
+                -> 2028 - 04 - 01
+
+            -> End Of Support 
+
+                -> 2030 - 04 - 01
+            
+            -> End Of Life 
+            
+                -> 2032 - 04 - 01
+
+
+    -> Publish Hardware Models To Service Catalog 
+
+    -> Service Catalog 
+
+        -> It's a self service that end users within the Organization 
+        will be using for requesting assets / services 
+
+        -> From IT Asset Management Point Of View, we should publish 
+        all or most Requested Devices Within The Organization, 
+        as it allows end users to request assets when required 
+
+        
 
 
 
