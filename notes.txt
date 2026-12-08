@@ -759,7 +759,45 @@ Class - 14
         as it allows end users to request assets when required 
 
         
+Class - 15
+==========
 
+    -> Procurement 
+
+        -> The Procurement Team Can Use ServiceNow Procurement Application
+        To Create Purchase Orders and to obtain items for Fulfilling 
+        Service Catalog Requests 
+
+        -> Procurement Offers Ability To Perform Following Functions 
+
+            -> Track Service Catalog Requests 
+
+            -> Create and Manage Purchase Orders 
+
+            -> Create and Manage Transfer Orders 
+
+            -> Receive Assets 
+
+        -> NOTE: Out OF The Box, No Procurement Options Are Available In ServiceNow 
+
+        -> The Procurement Plugin Adds Procurement Features To The PDI
+        In Order To Fully Manage The Lifecycle Of Hardware Assets,
+        it's Must To Install Procurement and Activate Procurement Plugin 
+
+
+    
+    -> Requested Items / Creating Asset Requests 
+
+        -> Let's Implement Following Flow 
+
+            -> How To Make Asset Request From User Perspective (HR / Developer)
+
+        -> NOTE: Asset Requests are typically made by end users 
+        trough service catalog. Most of the Organizations have a 
+        service portal so that all the Employees can make 
+        asset requests from there.
+
+        
 
 
 
