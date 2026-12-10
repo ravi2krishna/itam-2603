@@ -805,7 +805,169 @@ Class - 16
 
 
 
+Class - 17
+==========
 
+    -> Software Asset Management (SAM)
+
+        -> SAM Helps Organizations Understand
+
+            -> What Softwares It Owns 
+
+            -> What Software Is Being Used 
+
+            -> Who Is Using The Software 
+
+    -> Assume We Have Company Called fkart 
+
+        -> 10000 Employees 
+
+            - 8000 Laptops 
+            - 2000 Servers 
+            - Microsoft Office Pro 
+            - Adobe Photoshop Pro 
+            - etc 
+
+    
+        -> Now Going With IT Department 
+
+            -> How Many Microsoft Licenses Do We Own ? 
+
+            -> How Many Are Currently Being Used ? 
+
+            -> Who Is Using Them ? 
+
+            -> How Many Licenses Are Unused ? 
+
+            -> How Many Amount Can Be Saved Before Next Renewal ? 
+
+
+        -> Software Asset Management Focuses On 
+
+            -> Inventory 
+
+                -> What's Installed ? 
+
+            -> Licensing 
+
+                -> What Do We Own ? 
+
+            -> Optimization
+
+                -> What Can We Save ? 
+
+
+        -> For Example, We Have 
+
+            -> 1000 Computers 
+
+            -> 800 Adobe Photoshop 
+
+            -> This is Inventory 
+
+        
+        -> SAM Also Asks 
+
+            -> How Many Adobe Photoshop Licenses Did We Purchase ? 
+
+            -> How Many Consumed ? 
+
+            -> Who Is Consuming Them ? 
+
+            -> Are Some Unused ? 
+
+            -> Can We Reclaim Them ? 
+
+            -> Can We Reduce Renewal Quantity 
+
+    
+    -> Just For Connecting HAM and SAM 
+
+        -> Software Model 
+
+            -> A Software Model Represents The Software Product That An Organization Is Managing 
+
+                Software Model -> Software Installation 
+
+                Like Hardware Model -> Hardware Asset 
+
+            -> Software Model 
+
+                Adobe Photoshop Pro 
+                    Publisher: Adobe 
+                    Product: Photoshop
+                    Edition: Pro 
+                    Validity: 1 Year 
+
+            -> Software Installation
+
+                User-Laptop-001
+                    Software: Adobe Photoshop
+                    License Key: ASDG-9090-SDFG 
+                    Next Renewal: 10-10-2027 
+
+
+    -> Hardware Asset Management                                -> Software Asset Management 
+
+        -> Physical Assets                                          -> Software Assets 
+
+        -> Laptop                                                   -> Microsoft Office 
+
+        -> Server                                                   -> Oracle Database 
+
+        -> Hardware Model                                           -> Software Model 
+
+        -> Hardware Asset                                           -> Software Installation / Entitlement 
+
+        -> Stockrooms                                               -> Subscriptions/ Licenses 
+
+        -> Hardware Procurement                                     -> Software Procurement 
+
+        -> Hardware Deployment                                      -> Software Deployment 
+
+        -> Hardware Transfers                                       -> License Reallocations 
+
+        -> Hardware Retirement                                      -> Software Retirement 
+
+        -> Hardware Disposals                                       -> Software Termination 
+
+        -> Asset Cost                                               -> License Cost 
+
+
+    -> HAM 
+
+        -> We Bought 100 Laptops, Where Are They and Who Is Using Them and How Much Did We Spend ? 
+
+    -> SAM  
+
+        -> We Bought 100 Software Licenses, Who Is Using Them, How Many Are Unused and How Much Did We Spend ? 
+
+      
+    -> Just Like Hardware Asset Lifecycle, We Do Have Software Asset Lifecycle
+
+    -> Software Asset Lifecycle
+
+        -> Stage 1: Planning 
+
+        -> Stage 2: Acquisition 
+
+        -> Stage 3: Entitlement  
+
+        -> Stage 4: Deployment 
+
+        -> Stage 5: Usage 
+
+        -> Stage 6: Discovery (Software -> Configuration Item)
+
+        -> Stage 7: Reconciliation 
+
+        -> Stage 8: Optimization 
+
+        -> Stage 9: Reclamation  
+
+        -> Stage 10: Retirement 
+
+        
 
 
 
