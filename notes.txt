@@ -968,9 +968,177 @@ Class - 17
         -> Stage 10: Retirement 
 
         
+Class - 18
+==========
 
+    -> Software Asset Lifecycle
 
+        -> Stage 1: Planning 
 
+            -> Before Purchasing Software, The Organization Asks 
+
+                -> What Software Do We Need ? 
+
+                -> Who Needs This Software ?
+
+                -> How Many Users Need This Software ? 
+
+                -> Which Version Of Software Is Needed ? 
+
+                -> Who Is The Vendor ? 
+
+                -> What Is The Cost ? 
+
+                -> What Licensing Model ? (Monthly/Yearly)
+
+            -> We Have ABC Company, With 100 Developers Who Need 
+            Microsoft Copilot Licenses For Code Generation 
+
+        
+        -> Stage 2: Acquisition 
+
+            -> Now ABC Company Bought 100 Licenses For Copilot 
+
+                ABC Technology
+                    |
+                Vendor(Microsoft)
+                    |
+                Purchase Agreement 
+                    |
+                100 Software Licenses 
+
+            -> Information Might Also Include 
+
+                -> Product: Copilot
+                -> License Type: Monthly Subscription 
+                -> Quantity: 100 
+                -> Price: $2000 
+                -> Start Date 
+                -> End Date 
+
+        -> Stage 3: Entitlement 
+
+            -> A Software Entitlement is a record that details terms and Conditions,
+            quantity and cost of the Software your Organization purchased 
+
+            -> NOTE: ServiceNow Records Purchased Rights Through Software Entitlement 
+
+            -> Conceptually:
+
+                Software Model 
+                Microsoft Copilot
+                Software Entitlement
+                100 Rights 
+
+        -> Stage 4: Deployment 
+
+            -> Now Organization Deploys The Softwares To Users 
+
+                --- Ravi    
+                --- John
+                --- Mike 
+                .
+                .
+                .
+
+        
+        -> Stage 5: Usage 
+
+            -> Employees Start Using The Softwares 
+
+                100 Copilot Licenses    
+                    |
+                70 Licenses allocated
+                    |
+                60 Actively Being Used
+                    |
+                10 Allocated, But Underutilized
+                    |
+                20 Licenses Available 
+
+        
+        -> Stage 6: Discovery
+
+            -> ServiceNow Discovery Process Provides Information 
+            On Software Assets During ITOM Implementation 
+
+                Server / Laptop
+                    |
+                Mid Server 
+                    |
+                Discovery
+                    |
+                Software Installations 
+                    |
+                Update In CMDB 
+
+        
+        -> Stage 7: Reconciliation 
+
+            -> Reconciliation Asks, Based On Consumption ? 
+
+                -> Purchased - 100 
+                -> Consumption - 80 
+                -> Idle - 20 
+            
+            -> ServiceNow Has An Automated Process, that runs daily / weekly 
+            you can schedule with Discovery, then it creates Reconciliation
+            results and presents with consumption and idle 
+
+        
+        -> Stage 8: Optimization 
+
+            -> Based On Above Organizations Can Investigate 
+
+                -> 20 Unused 
+
+                -> Reclaim 
+
+                -> Make Them Available For Some Other Users 
+
+                -> What Actions Can Be Done Before Next Renewal 
+
+                -> Only 80 Licenses Needed 
+
+                -> Review Renewal Quantity 
+
+        
+
+        -> Stage 9: Reclamation 
+
+            -> Reclamation Means Recovering Software Rights That Are No Longer Needed or Used 
+
+                Employee Leaves Organization
+                            |
+                    Copilot License Assigned
+                            |
+                Recover The License Allocated
+                            |
+                        Reclaim 
+                            |
+                        License Available
+                            |
+                    Assign To Another Employee
+                    
+        
+        
+        -> Stage 10: Retirement 
+
+            -> Software Can Eventually Reach 
+
+                -> End Of Support 
+
+                -> End Of Life 
+
+                    Software 
+                        |
+                End Of Support Approaching 
+                        |
+                Risk Assessment
+                        |
+                Replace / Upgrade / Remove 
+                        |
+                Retire Old Version 
 
 
 
